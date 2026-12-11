@@ -1,4 +1,4 @@
-# Fractions Quiz · LearnWithNitin
+# Fractions Quiz · LearnwithNitin
 
 A free fractions quiz with 60 questions in three levels. No login needed, and every answer comes with a short explanation.
 
@@ -29,4 +29,4 @@ A free fractions quiz with 60 questions in three levels. No login needed, and ev
 - Best score remembered on your device
 - Works on phones, tablets and computers
 
-Made by **LearnWithNitin**.
+Made by **LearnwithNitin**.
